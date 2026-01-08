@@ -1,4 +1,3 @@
-# STEP 5: VERSI LENGKAP - Dengan Kategori & Tanggal
 # File: keuangan.py
 
 import json
