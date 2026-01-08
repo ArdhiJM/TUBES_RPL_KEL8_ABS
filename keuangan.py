@@ -1,5 +1,3 @@
-# File: keuangan.py
-
 import json
 import os
 from datetime import datetime
